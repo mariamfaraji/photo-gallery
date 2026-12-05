@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Interactive Photo Gallery</h1>
+
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <img class="preview"
+         src="https://picsum.photos/id/1015/600/400"
+         alt="Beautiful Mountains"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <img class="preview"
+         src="https://picsum.photos/id/1018/600/400"
+         alt="Wonderful Nature"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <img class="preview"
+         src="https://picsum.photos/id/1016/600/400"
+         alt="Peaceful Landscape"
+         onmouseover="upDate(this)"
+         onmouseout="undo()">
+
+    <script src="script.js"></script>
+
+</body>
+</html>
